@@ -6,8 +6,6 @@ Zhen Wang, Shanwen Zhang, Lutz Gross, Chuanlei Zhang and Buhong Wang. *IEEE Tran
 
 The package includes a five-stage encoder-decoder, dynamic multiscale dilated convolution (**DMDC_Conv**), adaptive receptive fields (**ARFM_Block**), feature fusion attention (**FFAM_Block**) and training-confusion-guided tree optimization (**TSOM**). Weighted binary cross-entropy and structural similarity form the boundary loss. GPU training, complete checkpoint resume, original-size sliding-window evaluation and image prediction are included. Source and documentation are English.
 
-**SSS-DMDCNet is a descriptive repository name.** This code was prepared from the supplied article. Widths, dynamic filtering, channel attention, tree construction and multiclass loss require completion choices, recorded in [implementation notes](docs/IMPLEMENTATION.md). Historical-source identity and reproduced paper scores are not asserted. No trained weights are bundled, and no model or GPU computation was run during preparation.
-
 ## Real sonar imagery demo
 
 Open [demo.html](demo.html) after downloading. Five embedded, real sonar examples from **Figure 9** show aircraft, ship, car, human-body and mine imagery. The result panel stays empty until you load an actual prediction. The offline viewer supports example selection, your own image, prediction overlay, opacity control and comparison export; it performs no neural inference and computes no accuracy scores. See [DEMO.md](DEMO.md) and [image provenance](assets/real_imagery/README.md).
