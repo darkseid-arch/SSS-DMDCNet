@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the article when using this companion implementation."
+title: "SSS-DMDCNet: Side-Scan Sonar Image Segmentation"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - name: "darkseid-arch"
+preferred-citation:
+  type: article
+  title: "Fused Adaptive Receptive Field Mechanism and Dynamic Multiscale Dilated Convolution for Side-Scan Sonar Image Segmentation"
+  authors:
+    - family-names: Wang
+      given-names: Zhen
+    - family-names: Zhang
+      given-names: Shanwen
+    - family-names: Gross
+      given-names: Lutz
+    - family-names: Zhang
+      given-names: Chuanlei
+    - family-names: Wang
+      given-names: Buhong
+  journal: "IEEE Transactions on Geoscience and Remote Sensing"
+  volume: "60"
+  year: 2022
+  doi: 10.1109/TGRS.2022.3201248
+  start: "1"
+  end: "17"

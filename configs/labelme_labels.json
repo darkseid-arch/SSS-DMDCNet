@@ -1,0 +1,8 @@
+{
+  "background": 0,
+  "aircraft": 1,
+  "ship": 2,
+  "car": 3,
+  "human_body": 4,
+  "mine": 5
+}

@@ -1,0 +1,75 @@
+{
+  "paper_doi": "10.1109/TGRS.2022.3201248",
+  "page": 9,
+  "figure": 9,
+  "source": "User-supplied paper; original-image strip embedded in Figure 9",
+  "source_strip_dimensions": [
+    1060,
+    240
+  ],
+  "coordinate_convention": "left,top,right,bottom; bottom/right excluded",
+  "rights": "IEEE article imagery; excluded from the source-code MIT license. No redistribution permission is represented.",
+  "purpose": "Qualitative input examples only. No ground truth or trained predictions bundled.",
+  "samples": [
+    {
+      "id": "aircraft",
+      "name": "Aircraft",
+      "path": "assets/real_imagery/aircraft.png",
+      "crop_box": [
+        0,
+        0,
+        208,
+        208
+      ],
+      "sha256": "aa2ec3784f4dc806904c1576b0e2f6ef1d567b2fb3ae0a88a55d177d4b2467ef"
+    },
+    {
+      "id": "ship",
+      "name": "Ship",
+      "path": "assets/real_imagery/ship.png",
+      "crop_box": [
+        214,
+        0,
+        422,
+        208
+      ],
+      "sha256": "2345a03c0909d26683669240417c1c2e6ca968a41cfdcd04c45b8c18c700f7ce"
+    },
+    {
+      "id": "car",
+      "name": "Car",
+      "path": "assets/real_imagery/car.png",
+      "crop_box": [
+        427,
+        0,
+        635,
+        208
+      ],
+      "sha256": "92eaad4a37554a269db439e0795a2e199dddd8fa642e4267e772aa0fdf26f3d6"
+    },
+    {
+      "id": "human_body",
+      "name": "Human Body",
+      "path": "assets/real_imagery/human_body.png",
+      "crop_box": [
+        639,
+        0,
+        847,
+        208
+      ],
+      "sha256": "891151351a8e15962063e07a7ad0776d2fcdcb6c06e1f75ccfb615fe0b055524"
+    },
+    {
+      "id": "mine",
+      "name": "Mine",
+      "path": "assets/real_imagery/mine.png",
+      "crop_box": [
+        852,
+        0,
+        1060,
+        208
+      ],
+      "sha256": "efad840557a147cae5e583cd3bc6f15ca4b7f6fe4c1ceafc44f02742bdd6dc82"
+    }
+  ]
+}

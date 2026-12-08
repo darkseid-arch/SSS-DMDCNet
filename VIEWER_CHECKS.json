@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-07",
+  "javascript_syntax": "passed: node --check",
+  "browser": "ChatGPT in-app browser, local loopback HTTP",
+  "status": "passed",
+  "checks": [
+    "Initial aircraft real-image rendering and desktop layout",
+    "Ship, car, human-body and mine selection with loaded-image captions",
+    "Reset action",
+    "Default empty prediction state and disabled opacity/export controls",
+    "No error/warning entries in browser console"
+  ],
+  "images_per_example": [
+    208,
+    208
+  ],
+  "inference_executed": false,
+  "not_checked": [
+    "Importing actual trained predictions",
+    "Comparison export with a trained result",
+    "Neural inference",
+    "Mobile viewport",
+    "All browser/platform combinations"
+  ]
+}

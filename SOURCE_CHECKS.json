@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "mode": "static_only",
+  "python_sources": 20,
+  "training_profiles": 3,
+  "local_markdown_links": 13,
+  "real_image_samples": 5,
+  "default_predictions": 0,
+  "checks": [
+    "Python AST",
+    "local imports",
+    "configuration invariants",
+    "GPU entry points",
+    "local Markdown links",
+    "embedded PNG bytes/dimensions/SHA256",
+    "English text"
+  ],
+  "model_imported": false,
+  "model_executed": false,
+  "gpu_probed": false,
+  "numerical_runtime_checks": "supplied_not_executed",
+  "limits": "Static checks do not establish numerical correctness, memory capacity or benchmark accuracy."
+}

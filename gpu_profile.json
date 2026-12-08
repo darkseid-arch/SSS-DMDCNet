@@ -1,0 +1,32 @@
+{
+  "project": "SSS-DMDCNet",
+  "default_device": "cuda:0",
+  "commands": {
+    "train": [
+      "run.py",
+      "train",
+      "--config",
+      "{root}/gpu_config.json"
+    ],
+    "validate": [
+      "run.py",
+      "evaluate",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--manifest",
+      "{root}/data/sonar/val.json",
+      "--output",
+      "{root}/artifacts/gpu/validation.json"
+    ],
+    "predict": [
+      "run.py",
+      "predict",
+      "--checkpoint",
+      "{root}/artifacts/gpu/best.pt",
+      "--image",
+      "{root}/assets/real_imagery/aircraft.png",
+      "--output",
+      "{root}/artifacts/gpu/prediction"
+    ]
+  }
+}

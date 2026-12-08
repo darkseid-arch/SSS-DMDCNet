@@ -1,0 +1,93 @@
+{
+  "model": {
+    "in_channels": 3,
+    "num_classes": 2,
+    "widths": [
+      32,
+      64,
+      128,
+      256,
+      512
+    ],
+    "tree_channels": 64,
+    "tree_groups": 32,
+    "edge_kernel": 7,
+    "freeze_bn": false,
+    "use_dmdc": true,
+    "use_arfm": true,
+    "use_ffam": true,
+    "use_tree": true
+  },
+  "data": {
+    "train": "../data/sonar_binary/train.json",
+    "val": "../data/sonar_binary/val.json",
+    "test": "../data/sonar_binary/test.json",
+    "num_classes": 2,
+    "class_names": [
+      "background",
+      "foreground"
+    ],
+    "palette": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        255,
+        90,
+        70
+      ]
+    ],
+    "label_mode": "binary",
+    "ignore_index": 255,
+    "channels": [
+      0,
+      1,
+      2
+    ],
+    "image_scale": 255,
+    "crop_size": 256,
+    "patches_per_scene": 5,
+    "scale_range": [
+      0.8,
+      1.2
+    ],
+    "color_jitter": 0,
+    "rotate90": true,
+    "foreground_values": [
+      1,
+      255
+    ],
+    "background_values": [
+      0
+    ],
+    "ignore_values": [
+      128
+    ]
+  },
+  "training": {
+    "output": "../artifacts/binary",
+    "epochs": 300,
+    "batch_size": 16,
+    "workers": 4,
+    "lr": 0.0001,
+    "min_lr": 1e-05,
+    "hold_epochs": 120,
+    "weight_decay": 0,
+    "seed": 42,
+    "precision": "fp32",
+    "alpha": 0.5,
+    "boundary_gamma": 5,
+    "boundary_window": 31,
+    "ssim_window": 11,
+    "clip_grad": 1,
+    "tree_warmup_epochs": 5,
+    "tree_calibration_images": 64
+  },
+  "validation": {
+    "mode": "tile",
+    "size": 256,
+    "overlap": 64
+  }
+}
