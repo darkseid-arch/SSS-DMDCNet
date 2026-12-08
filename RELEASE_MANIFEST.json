@@ -143,8 +143,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8420,
-      "sha256": "ec735bd0fb5d029ddf7e196c9aa16ec1cc4bc9292c7469bd440ff00e5bb9a695"
+      "bytes": 7926,
+      "sha256": "ab973c732c59a7f4d0aa36d0c19a7152ecf5208d00b3cbf30a274760f72972b2"
     },
     {
       "path": "requirements-gpu.txt",
