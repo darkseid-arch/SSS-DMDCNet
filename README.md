@@ -2,7 +2,7 @@
 
 PyTorch code accompanying **Fused Adaptive Receptive Field Mechanism and Dynamic Multiscale Dilated Convolution for Side-Scan Sonar Image Segmentation**.
 
-Zhen Wang, Shanwen Zhang, Lutz Gross, Chuanlei Zhang and Buhong Wang. *IEEE Transactions on Geoscience and Remote Sensing*, volume 60, article 5116817, 2022. [Paper DOI](https://doi.org/10.1109/TGRS.2022.3201248).
+Zhen Wang, Shanwen Zhang, Lutz Gross, Chuanlei Zhang and Buhong Wang. *IEEE Transactions on Geoscience and Remote Sensing*, volume 60, article 5116817, 2022.
 
 The package includes a five-stage encoder-decoder, dynamic multiscale dilated convolution (**DMDC_Conv**), adaptive receptive fields (**ARFM_Block**), feature fusion attention (**FFAM_Block**) and training-confusion-guided tree optimization (**TSOM**). Weighted binary cross-entropy and structural similarity form the boundary loss. GPU training, complete checkpoint resume, original-size sliding-window evaluation and image prediction are included. Source and documentation are English.
 
